@@ -8,3 +8,8 @@ Codesplain is the code editor that makes the code explain itself to you.
 - [Material-UI](http://www.material-ui.com/#/) React components that implement Google's Material Design standard
 - [Codemirror](http://codemirror.com/) Open-source text-editor that runs in the browser. Written in Javascript
 - [Redux](http://redux.js.org/) State management independent of React.
+
+## Developer Tools
+- [React-devtools](https://github.com/facebook/react-devtools) - Available for Firefox + Chrome
+- [Atom text editor](https://atom.io)
+  - [Linter](https://atom.io/packages/linter) + [linter-eslint](https://atom.io/packages/linter-eslint) to get live feedback for your code
